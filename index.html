@@ -1,192 +1,183 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sinapis Creativo</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sinapis Creativo | Identidad y estrategia para tu marca</title>
+<meta name="description" content="Agencia de marketing digital: identidad visual, contenido y estrategia para hacer crecer tu negocio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Shrikhand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="header">
-        <nav class="nav">
-            <img src="Sinapis Creativo Logo PNG.png" alt="Sinapis" class="nav__logo" >
+<body class="is-loading">
 
-            <button class="nav__boton" id="boton">
-                ☰
-            </button>
+<!-- Pantalla de carga -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__half loader__half--top"></div>
+  <div class="loader__half loader__half--bottom"></div>
+  <div class="loader__center">
+    <div class="pose pose--1 loader__mascot"><img src="mustard_1.png" alt=""></div>
+    <div class="loader__bar"><span id="loader-fill"></span></div>
+    <p class="loader__txt">Plantando semilla… <b id="loader-num">0</b>%</p>
+  </div>
+</div>
 
-            <ul class="nav__menu">
-                <li class="nav__item"><a href="#sobre-nosotros" class="nav__link">Sobre nosotros</a></li>
-                <li class="nav__item"><a href="#portafolio" class="nav__link">Portafolio</a></li>
-                <li class="nav__item"><a href="#paquetes" class="nav__link">Paquetes</a></li>
-                <li class="nav__item"><a href="#contacto" class="nav__link nav__hablemos">Hablemos</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- Progreso de scroll con mascota caminando -->
+<div class="prog" aria-hidden="true">
+  <div class="prog__fill" id="prog-fill"></div>
+  <div class="prog__walker" id="walker"><div class="pose pose--2"><img src="mustard_2.png" alt=""></div></div>
+</div>
 
-    <main>
-        <section class="hero">
-            <div class="hero__fondo"></div>
-            <div class="hero__container">
-                <div class="hero__contenido">
-                    <h1 class="hero__titulo">Identidad y Estrategia que hacen destacar tu marca.</h1>
-                    <p class="hero__descripcion">Olvídate de lo ordinario. Construimos marcas con alma y estrategias de marketing digital diseñadas para conectar, convertir y hacer escalar tu negocio.</p>
-                    <div class="hero__btn-content">
-                        <a href="#sobre-nosotros" class="hero__btn">Nuestra Historia</a>
-                        <a href="#portafolio" class="hero__btn">Ver Proyectos</a>
-                    </div>
-                    
-                </div>
+<header class="header">
+  <nav class="nav">
+    <a href="#inicio" class="nav__logo logo-crop"><img src="Sinapis_Creativo_Logo_PNG.png" alt="Sinapis Creativo"></a>
+    <button class="nav__boton" id="boton" aria-label="Abrir menú">☰</button>
+    <ul class="nav__menu" id="menu">
+      <li><a href="#sobre-nosotros" class="nav__link">Sobre nosotros</a></li>
+      <li><a href="#proceso" class="nav__link">Proceso</a></li>
+      <li><a href="#portafolio" class="nav__link">Portafolio</a></li>
+      <li><a href="#paquetes" class="nav__link">Paquetes</a></li>
+      <li><a href="#contacto" class="nav__link nav__hablemos">Hablemos</a></li>
+    </ul>
+  </nav>
+</header>
 
-                <div class="hero__visual">
-                    <img src="mustard 2.png" alt="Mustard" class="hero__mustard">
-                </div>
-                
-            </div>
-            
-
-        </section>
-        <div class="linea"></div>
-
-        <section class="about" id="sobre-nosotros">
-            <div class="about__container">
-                <h2 class="about__titulo">La semilla de nuestro origen.</h2>
-                <p class="about__descripcion">El reino de los cielos es semejante al grano de mostaza, que un hombre tomó y sembró en su campo; el cual a la verdad es la más pequeña de todas las semillas; pero cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, de tal manera que vienen las aves del cielo y hacen nidos en sus ramas» <cite>— Mateo 13:31-32</cite>. </p>
-                <p class="about__descripcion">Todo gran proyecto comienza con un paso pequeño, casi imperceptible. Inspirados en la parábola bíblica, elegimos el nombre <strong>Sinapis</strong> (semilla de mostaza): la más pequeña de todas las semillas, pero que al ser sembrada y cuidada, crece hasta convertirse en la hortaliza más grande, creando ramas fuertes donde otros pueden refugiarse.</p>
-                <p class="about__descripcion">Así es exactamente como vemos tu negocio. Somos la semilla de mostaza de tu emprendimiento. A través de una identidad visual sólida y estrategias de marketing digital precisas, nos encargamos de nutrir tu proyecto para hacerlo crecer, destacar y dominar su sector.</p>
-            </div>
-        </section>
-        <div class="linea"></div>
-        
-        <section class="portfolio" id="portafolio">
-            <div class="portfolio__container">
-        
-                <h2 class="portfolio__title">Lo que hemos cosechado</h2>
-                <p class="portfolio__description">
-                Diseño estratégico y contenido visual que convierte. Usa las flechas para explorar nuestros trabajos.
-                </p>
-
-                <div class="portfolio__layout">
-            
-                    <img src="mustard 4.png" alt="Mustard la mascota" class="portfolio__mascota">
-
-                    <div class="portfolio__card">
-                        <div class="portfolio__viewer" id="proyecto-activo"></div>
-                
-                        <div class="portfolio__controls">
-                            <button class="portfolio__btn portfolio__btn--prev" id="btn-prev">◄</button>
-                            <button class="portfolio__btn portfolio__btn--next" id="btn-next">►</button>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-        <section class="paquetes" id="paquetes">
-            <h2 class="paquetes__title-principal">Paquetes</h2>
-            <div class="paquetes__container">
-                <div class="paquetes__content">
-                    <h3 class="paquetes__titulo">Sinapis Brote</h3>
-                    <p class="paquetes__descripcion">Ideal para negocios que necesitan un impacto visual inmediato y "ordenar la casa".</p>
-                    <ul class="paquetes__item">
-                        <li class="paquetes__list">8 Publicaciones mensuales</li>
-                        <li class="paquetes__list">1 Sesión de grabación</li>
-                        <li class="paquetes__list">Métricas básicas</li>
-                        <li class="paquetes__list">Ads (opcional)</li>
-                    </ul>
-                </div>
-                <div class="paquetes__content">
-                    <h3 class="paquetes__titulo">Sinapis Ascenso</h3>
-                    <p class="paquetes__descripcion">Para marcas que buscan dejar de solo vender productos y empezar a construir relaciones.</p>
-                    <ul class="paquetes__item">
-                        <li class="paquetes__list">12 Publicaciones mensuales</li>
-                        <li class="paquetes__list">2 pautas de grabación</li>
-                        <li class="paquetes__list">Métricas avanzadas</li>
-                        <li class="paquetes__list">Ads (opcional)</li>
-                    </ul>
-                </div>
-                <div class="paquetes__content">
-                    <h3 class="paquetes__titulo">Sinapis Expansion</h3>
-                    <p class="paquetes__descripcion">El plan definitivo para posicionar tu negocio como el referente indiscutible de tu zona.</p>
-                    <ul class="paquetes__item">
-                        <li class="paquetes__list">16 Publicaciones mensuales</li>
-                        <li class="paquetes__list">4 pautas de grabación</li>
-                        <li class="paquetes__list">4 historias a la semana</li>
-                        <li class="paquetes__list">Métricas Avanzadas</li>
-                        <li class="paquetes__list">Ads (opcional)</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-
-
-        <section class="contact" id="contacto">
-            <div class="contact__container">
-
-                <div class="contact__card">
-                    <span class="contact__subtitle">Da el primer paso</span>
-                    <h2 class="contact__title">¿Listo para plantar tu semilla?</h2>
-                    <p class="contact__description">
-                        Hablemos sobre tu negocio y diseñemos la estrategia exacta para que comiences a dominar tu sector. Sin compromisos, pura estrategia.
-                    </p>
-
-                    <a href="https://wa.me/584244381898?text=Hola%20Sinapis,%20quiero%20hacer%20crecer%20mi%20negocio" target="_blank" class="contact__btn">
-                        Iniciar Conversación
-                    </a>
-                </div>
-            
-                <div class="contact__mascot-wrapper">
-                    <img src="mustard 3.png" alt="Mustard esperando tu mensaje" class="contact__mascot">
-                </div>
-            
-            </div>
-        </section>
-
-
-        
-    </main>
-
-    <footer class="footer">
-    <div class="footer__container">
-        
-        <div class="footer__brand">
-            <h3 class="footer__logo">SINAPIS CREATIVO<span>.</span></h3>
-            <p class="footer__tagline">
-                Transformamos pequeñas ideas en marcas de gran impacto. Estrategia, diseño e identidad visual que hacen escalar tu negocio.
-            </p>
+<main>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__rays" data-p="-0.05"></div>
+    <div class="hero__container">
+      <div class="hero__contenido">
+        <h1 class="hero__titulo">
+          <span class="w"><i>Identidad</i></span> <span class="w"><i>y</i></span> <span class="w"><i>estrategia</i></span>
+          <span class="w"><i>que</i></span> <span class="w"><i>hacen</i></span> <span class="w"><i>destacar</i></span>
+          <span class="w"><i>tu</i></span> <span class="w"><i>marca.</i></span>
+        </h1>
+        <p class="hero__descripcion" data-r="up">Olvídate de lo ordinario. Construimos marcas con alma y estrategias de marketing digital diseñadas para conectar, convertir y hacer escalar tu negocio.</p>
+        <div class="hero__btns" data-r="up">
+          <a href="#sobre-nosotros" class="btn btn--green">Nuestra historia</a>
+          <a href="#portafolio" class="btn btn--ghost">Ver proyectos</a>
         </div>
-
-        <div class="footer__links">
-            <h4 class="footer__title">Navegación</h4>
-            <ul class="footer__menu">
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
-                <li><a href="#portafolio">Proyectos</a></li>
-                <li><a href="#paquetes">Paquetes</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </div>
-
-        <div class="footer__social">
-            <h4 class="footer__title">Conecta</h4>
-            <div class="footer__icons">
-                <a href="https://www.instagram.com/sinapis_creativo/" target="_blank" aria-label="Instagram">Instagram</a>
-                <a href="https://wa.me/584244381898" target="_blank" aria-label="WhatsApp">WhatsApp</a>
-            </div>
-        </div>
-
+      </div>
+      <div class="hero__visual" id="hero-visual">
+        <div class="bubble" id="bubble">¡Toca a Mustard!</div>
+        <button class="hero__mascot pose pose--2" id="mascot" aria-label="Mustard, toca para cambiar de pose"><img src="mustard_2.png" alt="Mustard, la mascota de Sinapis"></button>
+        <span class="sticker sticker--a" data-m="18">Branding</span>
+        <span class="sticker sticker--b" data-m="-26">Contenido</span>
+        <span class="sticker sticker--c" data-m="14">Estrategia</span>
+      </div>
     </div>
+  </section>
 
-    <div class="footer__bottom">
-        <p>&copy; 2026 Sinapis Creativo. Todos los derechos reservados.</p>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee">
+      <span>Branding ✺ Redes sociales ✺ Estrategia ✺ Contenido ✺ Producción ✺ Ads ✺ </span>
+      <span>Branding ✺ Redes sociales ✺ Estrategia ✺ Contenido ✺ Producción ✺ Ads ✺ </span>
+      <span>Branding ✺ Redes sociales ✺ Estrategia ✺ Contenido ✺ Producción ✺ Ads ✺ </span>
+      <span>Branding ✺ Redes sociales ✺ Estrategia ✺ Contenido ✺ Producción ✺ Ads ✺ </span>
     </div>
+  </div>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="about" id="sobre-nosotros">
+    <div class="about__container">
+      <div class="about__mascot" data-r="left"><div class="pose pose--3"><img src="mustard_3.png" alt="Mustard señalándose"></div></div>
+      <div class="about__texto">
+        <h2 class="titulo" data-r="up">La semilla de nuestro origen.</h2>
+        <blockquote class="scrub" data-scrub>El reino de los cielos es semejante al grano de mostaza, que un hombre tomó y sembró en su campo; el cual a la verdad es la más pequeña de todas las semillas; pero cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, de tal manera que vienen las aves del cielo y hacen nidos en sus ramas.</blockquote>
+        <cite data-r="up">— Mateo 13:31-32</cite>
+        <p class="about__p" data-r="up">Todo gran proyecto comienza con un paso pequeño, casi imperceptible. Inspirados en la parábola bíblica, elegimos el nombre <strong>Sinapis</strong> (semilla de mostaza): la más pequeña de todas las semillas, pero que al ser sembrada y cuidada crece hasta crear ramas fuertes donde otros pueden refugiarse.</p>
+        <p class="about__p" data-r="up">Así vemos tu negocio. Somos la semilla de mostaza de tu emprendimiento: con identidad visual sólida y marketing digital preciso, nutrimos tu proyecto para que crezca, destaque y domine su sector.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="proceso" id="proceso">
+    <h2 class="titulo titulo--c" data-r="up">Así crece tu marca</h2>
+    <ol class="proceso__lista" id="proc">
+      <li data-r="left"><h3>Semilla</h3><p>Escuchamos tu negocio, tu público y tu competencia para definir por dónde empezar.</p></li>
+      <li data-r="right"><h3>Riego</h3><p>Diseñamos la identidad y la estrategia: qué decir, cómo se ve y dónde se publica.</p></li>
+      <li data-r="left"><h3>Crecimiento</h3><p>Producimos contenido, grabaciones y publicaciones con constancia mes a mes.</p></li>
+      <li data-r="right"><h3>Cosecha</h3><p>Medimos resultados, ajustamos y escalamos lo que funciona.</p></li>
+    </ol>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section class="portfolio" id="portafolio">
+    <div class="portfolio__head">
+      <div>
+        <h2 class="titulo" data-r="up">Lo que hemos cosechado</h2>
+        <p data-r="up">Diseño estratégico y contenido visual que convierte. Baja y descubre cada proyecto.</p>
+      </div>
+      <div class="pose pose--4 portfolio__mascot" data-r="right"><img src="mustard_4.png" alt="Mustard trabajando"></div>
+    </div>
+    <div class="stack" id="stack"></div>
+  </section>
+
+  <!-- PAQUETES -->
+  <section class="paquetes" id="paquetes">
+    <h2 class="titulo titulo--c" data-r="up">Paquetes</h2>
+    <div class="paquetes__container">
+      <article class="plan" data-r="up">
+        <svg viewBox="0 0 64 64" class="plan__ico" aria-hidden="true"><path d="M32 58V30" /><path d="M32 34c-10 0-14-7-14-14 10 0 14 6 14 14z"/><path d="M32 30c0-8 5-13 13-13 0 8-5 13-13 13z"/></svg>
+        <h3>Sinapis Brote</h3>
+        <p>Ideal para negocios que necesitan un impacto visual inmediato y «ordenar la casa».</p>
+        <ul><li>8 publicaciones mensuales</li><li>1 sesión de grabación</li><li>Métricas básicas</li><li>Ads (opcional)</li></ul>
+      </article>
+      <article class="plan plan--mid" data-r="up" style="--d:.12s">
+        <svg viewBox="0 0 64 64" class="plan__ico" aria-hidden="true"><path d="M32 60V22"/><path d="M32 46c-11 0-16-8-16-16 11 0 16 7 16 16z"/><path d="M32 38c0-10 6-16 16-16 0 10-6 16-16 16z"/><path d="M32 24c-6-1-9-5-9-11 6 1 9 5 9 11z"/></svg>
+        <h3>Sinapis Ascenso</h3>
+        <p>Para marcas que buscan dejar de solo vender productos y empezar a construir relaciones.</p>
+        <ul><li>12 publicaciones mensuales</li><li>2 pautas de grabación</li><li>Métricas avanzadas</li><li>Ads (opcional)</li></ul>
+      </article>
+      <article class="plan" data-r="up" style="--d:.24s">
+        <svg viewBox="0 0 64 64" class="plan__ico" aria-hidden="true"><path d="M32 60V30M32 44l-10-8M32 38l12-9M32 50l-7-5"/><circle cx="32" cy="20" r="14"/><circle cx="18" cy="28" r="8"/><circle cx="46" cy="28" r="8"/></svg>
+        <h3>Sinapis Expansión</h3>
+        <p>El plan definitivo para posicionar tu negocio como el referente indiscutible de tu zona.</p>
+        <ul><li>16 publicaciones mensuales</li><li>4 pautas de grabación</li><li>4 historias a la semana</li><li>Métricas avanzadas</li><li>Ads (opcional)</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="contact__container">
+      <div class="contact__card" data-r="up">
+        <h2 class="titulo">¿Listo para plantar tu semilla?</h2>
+        <p>Hablemos sobre tu negocio y diseñemos la estrategia exacta para que comiences a dominar tu sector. Sin compromisos, pura estrategia.</p>
+        <a href="https://wa.me/584244381898?text=Hola%20Sinapis,%20quiero%20hacer%20crecer%20mi%20negocio" target="_blank" rel="noopener" class="btn btn--green">Iniciar conversación</a>
+      </div>
+      <div class="pose pose--1 contact__mascot" data-r="right"><img src="mustard_1.png" alt="Mustard esperando tu mensaje"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__container">
+    <div>
+      <div class="logo-crop footer__logo"><img src="Sinapis_Creativo_Logo_PNG.png" alt="Sinapis Creativo"></div>
+      <p>Transformamos pequeñas ideas en marcas de gran impacto. Estrategia, diseño e identidad visual que hacen escalar tu negocio.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li><li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        <li><a href="#portafolio">Proyectos</a></li><li><a href="#paquetes">Paquetes</a></li><li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Conecta</h4>
+      <ul>
+        <li><a href="https://www.instagram.com/sinapis_creativo/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://wa.me/584244381898" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer__bottom">&copy; 2026 Sinapis Creativo. Todos los derechos reservados.</p>
 </footer>
 
-    <script src="script.js"></script>
-    
+<script src="script.js"></script>
 </body>
 </html>
